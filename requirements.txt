@@ -1,0 +1,8 @@
+﻿fastapi
+uvicorn[standard]
+python-multipart
+pymupdf
+sqlalchemy
+psycopg[binary]
+python-dotenv
+pydantic
